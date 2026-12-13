@@ -1,8 +1,8 @@
-node_modules/
-.expo/
-ios/
-android/
-dist/
-web-build/
+/node_modules/
+/.expo/
+/ios/
+/android/
+/dist/
+/web-build/
 *.ipa
 *.log
