@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Simple Alarm",
+    "slug": "simple-alarm",
+    "scheme": "simplealarm",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.hitsky1989.simplealarm",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "audio",
+          "audio"
+        ],
+        "NSMicrophoneUsageDescription": "Allow Simple Alarm to hear your spoken alarm commands for Gemini.",
+        "NSLocationWhenInUseUsageDescription": "Allow Simple Alarm to announce and display your current location when your alarm rings.",
+        "NSAlarmKitUsageDescription": "Allow Simple Alarm to schedule full-screen iOS Lock Screen alarms that ring even during Silent Mode or Focus.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "plugins": [
+      "expo-notifications",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow Simple Alarm to hear your spoken alarm commands for Gemini."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Simple Alarm to tell you where you are when your alarm goes off."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "9901b06a-f68a-40a8-a5f1-ce7a834365d2"
+      }
+    }
+  }
+}
